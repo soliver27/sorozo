@@ -1,0 +1,149 @@
+body{
+    background-image: url(teglafal.jpg);
+}
+
+
+
+
+main{
+    justify-content: center;
+    display: grid;
+    grid-template-areas:
+    "h h h"
+    "ar ar as"
+    "f f f"
+    ;
+    width: 1200px;
+    margin: 0 auto;
+    margin-top: 50px;
+    border: 1px solid white;
+}
+
+
+
+
+header{
+    grid-area: h;
+    height: 350px;
+    background-image: url('beer.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: none;
+    color: beige;
+    padding: 40px;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+header p {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+article{
+    grid-area: ar;
+    background-color: black;
+    padding: 20px;
+    font-size: 15px;
+}
+
+article h3{
+    font-size: 30px;
+    color: beige;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+table th,
+table td{
+
+    border: 1px solid gray;
+    padding: 3px;
+    text-align: center;
+}
+
+table th{
+    background-color: #111111;
+    color: white;
+    font-size: 18px;
+}
+
+table td{
+    color: white;
+    font-size: 16px;
+}
+
+table tbody tr:nth-child(odd){
+    background-color: #555555;
+}
+
+table tbody tr:nth-child(even){
+    background-color: black;
+}
+
+
+aside a{
+    display: block;
+    grid-area: as;
+    color: red;
+    text-align: center;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 5px;
+    font-weight: bold;
+    margin: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+
+}
+
+
+aside{
+    background-color: rgb(39, 39, 39);
+    
+}
+aside a:hover {
+    background-color: lightgrey;
+    color: white;
+}
+
+footer{
+    grid-area: f;
+    color: white;
+    text-align: center;
+    background-color: gray;
+}
+
+@media screen and (max-width:1210px){
+
+    main{
+
+        grid-template-areas:
+        "h"
+        "ar"
+        "as"
+        "f";
+
+        grid-template-columns: 1fr;
+
+        width: 100%;
+
+        margin-top: 0;
+    }
+    aside a{
+        max-width: 100%;
+        text-align: center;
+    }
+    footer{
+        max-width: 100%;
+    }
+
+}

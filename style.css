@@ -1,0 +1,130 @@
+body{
+    background-image: url(teglafal.jpg);
+}
+
+main{
+    justify-content: center;
+    display: grid;
+    grid-template-areas:
+    "h h h h"
+    "ar ar as as"
+    "f f f f"
+    ;
+    width: 1200px;
+    margin: 0 auto;
+    margin-top: 50px;
+    border: 1px solid white;
+}
+
+
+
+
+header{
+    grid-area: h;
+    height: 350px;
+    background-image: url('beer.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: none;
+    color: white;
+    padding: 40px;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+header p {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+article{
+    background-color: black;
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    font-size: 25px;
+    grid-area: ar;
+    text-align: left;
+    gap: 20px;
+    padding: 20px; 
+    grid-template-areas:
+        "cim cim"
+        "kep lista";
+    border: 5px gray;
+}
+
+article h3{
+    text-align: left;
+    grid-area: cim;
+}
+
+article img{
+    width: 250px; 
+    height: auto;
+    object-fit: cover; 
+    grid-area: kep;
+    border: 1px solid gray;
+    padding: 5px;
+    box-sizing: border-box;
+}
+article ul {
+    grid-area: lista;
+}
+
+aside a{
+    display: block;
+    grid-area: as;
+    color: red;
+    text-align: left;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 5px;
+    font-weight: bold;
+    margin: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+
+}
+
+
+aside{
+    background-color: rgb(39, 39, 39);
+    width: 250px;
+}
+aside a:hover {
+    background-color: lightgrey;
+    color: white;
+}
+
+footer{
+    grid-area: f;
+    color: white;
+    text-align: center;
+    background-color: gray;
+}
+
+
+@media screen and (max-width: 1300px) {
+    main {
+        grid-template-areas:
+            "h"
+            "ar"
+            "as"
+            "f";
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+    
+    article {
+        grid-template-areas:
+            "cim"
+            "kep"
+            "lista";
+        grid-template-columns: 1fr;
+    }
+    aside{
+        width: 100%;
+    }
+}
+
